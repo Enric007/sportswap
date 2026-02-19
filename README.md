@@ -11,3 +11,12 @@ A community-sharing web app to help students find sports partners and build conn
 ```bash
 npm install
 npm run dev
+
+
+## Step 2 — Commit your Sprint 1 setup
+Run:
+
+```bash
+git add .
+git commit -m "Sprint 1: add Express scaffold and Docker setup"
+git push
